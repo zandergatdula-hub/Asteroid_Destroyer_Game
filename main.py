@@ -14,7 +14,7 @@ show_instructions = False
 game_over = False
 
 spaceship_x = 350
-spaceship_y = 500
+spaceship_y = 470
 
 asteroids = []
 asteroids_speed = 3
@@ -92,6 +92,11 @@ text_game_over_render = text_game_over_font.render("GAME OVER", True, (100, 255,
 text_restart_font = pygame.font.Font('Fonts/Menu_font.ttf', 60)
 text_restart_render = text_restart_font.render("PRESS R TO RESTART", True, (255, 255, 255))
 
+text_arrow_left = font.render("<----", True, (255, 255, 255))
+text_arrow_right = font.render("---->", True, (255, 255, 255))
+text_font = pygame.font.SysFont("Arial", 30)
+text_game_instructions = text_font.render(" PRESS SPACE TO SHOOT", True,(255, 255, 255))
+
 # ASTEROIDS RANDOMIZER
 for i in range(6):
     asteroid = pygame.Rect(
@@ -162,7 +167,7 @@ while running:
                 score = 0
 
                 spaceship_x = 350
-                spaceship_y = 500
+                spaceship_y = 450
 
                 asteroids_speed = 3
 
@@ -280,6 +285,9 @@ while running:
         screen.blit(text_life, (20, 10))
         screen.blit(text_score, (20, 60))
         screen.blit(text_high_score, (550, 10))
+        screen.blit(text_arrow_left, (150, 550))
+        screen.blit(text_arrow_right, (250, 550))
+        screen.blit(text_game_instructions, (400, 550))
 
         for asteroid in asteroids:
             screen.blit(asteroids_surface, asteroid)

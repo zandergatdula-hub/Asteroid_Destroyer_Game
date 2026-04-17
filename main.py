@@ -92,8 +92,8 @@ text_game_over_render = text_game_over_font.render("GAME OVER", True, (100, 255,
 text_restart_font = pygame.font.Font('Fonts/Menu_font.ttf', 60)
 text_restart_render = text_restart_font.render("PRESS R TO RESTART", True, (255, 255, 255))
 
-text_arrow_left = font.render("<----", True, (255, 255, 255))
-text_arrow_right = font.render("---->", True, (255, 255, 255))
+text_arrow_left = font.render("<-----", True, (255, 255, 255))
+text_arrow_right = font.render("----->", True, (255, 255, 255))
 text_font = pygame.font.SysFont("Arial", 30)
 text_game_instructions = text_font.render(" PRESS SPACE TO SHOOT", True,(255, 255, 255))
 
